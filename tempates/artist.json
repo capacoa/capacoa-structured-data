@@ -1,0 +1,15 @@
+{
+  "@context": "http://schema.org/",
+  "@type": "--Person, PerformingGroup or organization; PerformingGroup would be an acceptable default value--",
+  "name": "--artist's name--",
+  "event": {
+    "@id": "https://capacoa.ca/data/showcase-events/capacoa-conference-2027",
+    "type": "ConferenceEvent",
+    "name": "CAPACOA Conference 2027",
+    "sameAs": "http://kg.artsdata.ca/resource/K43-15712",
+    "url": "https://conference.capacoa.ca/"
+  },
+  "sameAs": "--Artsdata ID of the artist, manually retrieved from kg.artsdata.ca--",
+  "url": "--official website url; optional - this data point can be retrieved by robots via the artist's Artsdata ID",
+  "mainEntityOfPage": "--url of artist profile page; optional--"
+}
