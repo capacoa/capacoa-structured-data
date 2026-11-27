@@ -10,6 +10,6 @@
     "url": "https://conference.capacoa.ca/"
   },
   "sameAs": "--Artsdata ID of the artist, manually retrieved from kg.artsdata.ca--",
-  "url": "--official website url; optional - this data point can be retrieved by robots via the artist's Artsdata ID",
-  "mainEntityOfPage": "--url of artist profile page; optional--"
+  "url": "--URL of the artist's official website; optional - robots can easily retrieve this data point via the artist's Artsdata ID",
+  "mainEntityOfPage": "--URL of the CAPACOA websitepage where the artist's profile is displayed; optional--"
 }
