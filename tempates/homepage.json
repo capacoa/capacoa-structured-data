@@ -1,0 +1,768 @@
+[
+   {
+      "@id": "https://capacoa.ca/data/showcase-events/alberta-showcase-2026",
+      "@context": "http://schema.org/",
+      "@type": "ConferenceEvent",
+      "additionalType": "http://kg.artsdata.ca/resource/Convention",
+      "about": {
+         "@type": "Thing",
+         "name": "Performing arts",
+         "sameAs": "http://www.wikidata.org/entity/Q184485"
+      },
+      "name": "Alberta Showcase 2026",
+      "startDate": "2026-10-23",
+      "endDate": "2026-10-25",
+      "location": {
+         "@type": "Place",
+         "sameAs": "http://kg.artsdata.ca/resource/K11-64",
+         "name": "Shell Theatre",
+         "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Fort Saskatchewan",
+            "addressRegion": "AB",
+            "postalCode": "T8L 0P7",
+            "streetAddress": "8700 87 St",
+            "addressCountry": "CA"
+         }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://www.artstouring.com/alberta-showcase/",
+      "organizer": [
+         {
+            "@type": "Organization",
+            "name": "Arts Touring Alliance of Alberta",
+            "sameAs": "http://kg.artsdata.ca/resource/K14-150"
+         }
+      ],
+      "performer": [
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Alfie Zappacosta",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-662"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Audrey Ochoa",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1047"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Boreal",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-961"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Brigade",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-852"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Derina Harvey Band",
+            "sameAs": "http://kg.artsdata.ca/resource/K10-274"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "DoubleSuede",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-856"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Drew Gregory",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7297"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Eric Leclerc",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7300"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Quatuor ESCA",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7299"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Green Thumb Theatre",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5408"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Horizon Ridge",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5685"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Jaiden Riley",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1134"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Jesse Peters",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5655"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Kellie Haines",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-536"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Laila Biali",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-485"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Matthew Byrne",
+            "sameAs": "http://kg.artsdata.ca/resource/K12-94"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Melafrique",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7298"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Ron Pearson",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7302"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Ryan Lindsay",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-503"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Southside Denny",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-588"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Sydney Mae",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7312"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "John Hewitt",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5656"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "The Misery Mountain Boys",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1205"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Dave Von Bieker",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-645"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Ukrainian Shumka Dancers",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7301"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Duo Chromatika",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7313"
+         }
+      ]
+   },
+   {
+      "@id": "https://capacoa.ca/data/showcase-events/contact-east-2026",
+      "@context": "http://schema.org/",
+      "@type": "ConferenceEvent",
+      "additionalType": "http://kg.artsdata.ca/resource/Convention",
+      "about": {
+         "@type": "Thing",
+         "name": "Performing arts",
+         "sameAs": "http://www.wikidata.org/entity/Q184485"
+      },
+      "name": "Contact East 2026",
+      "startDate": "2026-04-08",
+      "endDate": "2026-04-11",
+      "location": {
+         "@type": "Place",
+         "sameAs": "http://kg.artsdata.ca/resource/K14-130",
+         "name": "Imperial Theatre",
+         "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Saint John",
+            "addressRegion": "NB",
+            "postalCode": "E2L 5B8",
+            "streetAddress": "12 King Square S",
+            "addressCountry": "CA"
+         }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://atlanticpresenters.ca/contact-east/",
+      "organizer": [
+         {
+            "@type": "Organization",
+            "name": "Atlantic Presenters Association",
+            "sameAs": "http://kg.artsdata.ca/resource/K14-35"
+         }
+      ],
+      "performer": [
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Abigail Lapell",
+            "sameAs": "http://kg.artsdata.ca/resource/K12-153"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Aquakultre",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-672"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Association for Opera in Canada",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7278"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Axis Theatre Company",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5385"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "BABES, BABES, BABES! Burlesque & Drag Show",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-678"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Burnstick",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5090"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Cause & Effect Circus",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-733"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Chimera Dance Theatre Project",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5150"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Corpuscule Danse",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-741"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Daniel James McFadyen",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-355"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Durham County Poets",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7277"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "HEIST",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-916"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Jing Xia",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6017"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "John Muirhead",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7282"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "La Sporée/Sarah Bronsard",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-4243"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Little Misty",
+            "sameAs": "http://kg.artsdata.ca/resource/K5-45"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Logan Richard",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-494"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Mat Hughes",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-565"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Mocean Dance",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-178"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Natasha Blackwood",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-515"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Oktopus",
+            "sameAs": "http://kg.artsdata.ca/resource/K10-392"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Pony Girl",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7276"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Quartetto Gelato",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6002"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Roseneath Theatre",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6618"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Rube & Rake",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7280"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Sophie Lukacs",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1004"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Tanya Davis",
+            "sameAs": "http://kg.artsdata.ca/resource/K5-1322"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "The Dusty Halos",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7279"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Tina Leon",
+            "sameAs": "http://kg.artsdata.ca/resource/K5-1475"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Tocani",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7281"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Tyler Hache",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-637"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Zuppa",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7286"
+         }
+      ]
+   },
+   {
+      "@id": "https://capacoa.ca/data/showcase-events/pacific-contact-2026",
+      "@context": "http://schema.org/",
+      "@type": "ConferenceEvent",
+      "additionalType": "http://kg.artsdata.ca/resource/Convention",
+      "about": {
+         "@type": "Thing",
+         "name": "Performing arts",
+         "sameAs": "http://www.wikidata.org/entity/Q184485"
+      },
+      "name": "Pacific Contact 2026",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-04",
+      "location": {
+         "@type": "Place",
+         "sameAs": "http://kg.artsdata.ca/resource/K2-5487",
+         "name": "Port Theatre",
+         "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Nanaimo",
+            "addressRegion": "BC",
+            "postalCode": "V9R 6Z4",
+            "streetAddress": "125 Front Street",
+            "addressCountry": "CA"
+         }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://bclive.ca/pacific-contact-2026/",
+      "organizer": [
+         {
+            "@type": "Organization",
+            "name": "BC Live Performance Network",
+            "sameAs": "http://kg.artsdata.ca/resource/K14-200"
+         }
+      ],
+      "performer": [
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "AV & the Inner City",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-677"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Ballet Kelowna",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5377"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Théâtre Motus",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6216"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Kif Kif Sisters",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5999"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Wild Mint Arts",
+            "sameAs": "http://kg.artsdata.ca/resource/K3-190"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Little Onion Puppet Co.",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1327"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "La Nef",
+            "sameAs": "http://kg.artsdata.ca/resource/K10-350"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Originz",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1328"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Inverso Productions",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5187"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Joylyn",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-465"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Tymisha Harris",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-649"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Myc Sharratt & The Alibis",
+            "sameAs": "http://kg.artsdata.ca/resource/K3-155"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Meredith Moon",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7356"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Rum Ragged",
+            "sameAs": "http://kg.artsdata.ca/resource/K43-11368"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "La Famille Leblanc",
+            "sameAs": "http://kg.artsdata.ca/resource/K23-10287"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Garret T. Willie",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-725"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "The North Sound",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6107"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Chloé Dumoulin",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1060"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Trio Hochelaga",
+            "sameAs": "http://kg.artsdata.ca/resource/K43-6235"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "CC Duo",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1329"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Quatuor ESCA",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7299"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Laila Biali",
+            "sameAs": "http://kg.artsdata.ca/resource/K43-11263"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Tio Chorinho and Flávia Nascimento",
+            "sameAs": "http://kg.artsdata.ca/resource/K43-9298"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Transcendent Talas",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-7364"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Kobo Town",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-912"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Tricoter, Foolish Operations",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-721"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "The Fox Queen",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1264"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Oopsie and Queenage Wasteland - Candy Roberts",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-522"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "She Shoots, She Scores - Green Thumb",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5408"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Kellie Haines, Ventriloquist",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-536"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Jhoely Triana",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-848"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Le Patin Libre",
+            "sameAs": "http://kg.artsdata.ca/resource/K10-86"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Ballet Vancouver",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-764"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Pulsive Party",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1331"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Small Town Artillery",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1003"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "JaimesonRhy",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-902"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Olivia Khoury",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-4469"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Gay4Nature Collective",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-874"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "re:Naissance - Inferno & Orpheus in Underworld",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5146"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Ebony Roots",
+            "sameAs": "http://kg.artsdata.ca/resource/K43-5798"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Raga Echoes",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-958"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Empanadas Ilegales",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-822"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "The Harpoonist",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1330"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Sophie Lukacs",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-1004"
+         }
+      ]
+   },
+   {
+      "@id": "https://capacoa.ca/data/showcase-events/capacoa-conference-2027",
+      "@context": "http://schema.org/",
+      "@type": "ConferenceEvent",
+      "additionalType": "http://kg.artsdata.ca/resource/Convention",
+      "about": {
+         "@type": "Thing",
+         "name": "Performing arts",
+         "sameAs": "http://www.wikidata.org/entity/Q184485"
+      },
+      "name": "CAPACOA Conference 2027",
+      "startDate": "2027-11-15",
+      "endDate": "2027-11-19",
+      "location": {
+         "@type": "Place",
+         "sameAs": "http://kg.artsdata.ca/resource/K11-2",
+         "name": "National Arts Centre",
+         "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Ottawa",
+            "addressRegion": "ON",
+            "postalCode": "K1P 5W1",
+            "streetAddress": "1 Elgin Street",
+            "addressCountry": "CA"
+         }
+      },
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://conference.capacoa.ca/",
+      "organizer": [
+         {
+            "@type": "Organization",
+            "name": "CAPACOA",
+            "sameAs": "http://kg.artsdata.ca/resource/K16-211"
+         }
+      ]
+   }
+]
